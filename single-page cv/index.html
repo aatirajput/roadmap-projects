@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Muhammad Atif - Junior Frontend Developer</title>
+    <meta
+      name="description"
+      content="Explore Muhammad Atif's CV, skills, education, and frontend development experience."
+    />
+    <meta
+      name="keywords"
+      content="Muhammad Atif, Junior Frontend Developer, HTML, CSS, JavaScript, Figma, CV, Resume"
+    />
+    <meta name="author" content="Muhammad Atif" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- Open Graph: Facebook, LinkedIn, and other social networks -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muhammad Atif - Junior Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Explore Muhammad Atif's CV, skills, education, and frontend development experience."
+    />
+    <meta property="og:image" content="./og-image.svg" />
+    <meta property="og:image:alt" content="Muhammad Atif, Junior Frontend Developer" />
+    <meta property="og:locale" content="en_US" />
+    <style>
+      :root {
+        --ink: #1f2937;
+        --muted: #64748b;
+        --accent: #b45309;
+        --accent-soft: #ffedd5;
+        --navy: #172554;
+        --line: #e5e7eb;
+        --surface: #ffffff;
+        --page: #f3f4f6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        max-width: 860px;
+        margin: 40px auto;
+        padding: 48px 56px;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        background-color: var(--surface);
+        box-shadow: 0 18px 45px rgba(15, 23, 42, 0.10);
+        color: var(--ink);
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+        font-size: 0.96rem;
+        line-height: 1.7;
+      }
+
+      html {
+        background: var(--page);
+      }
+
+      header {
+        margin-bottom: 28px;
+      }
+
+      hr {
+        width: 64px;
+        height: 5px;
+        margin-bottom: 20px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--accent);
+      }
+
+      h1 {
+        margin-bottom: 2px;
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 3rem;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 32px 0 14px;
+        color: var(--navy);
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h2::after {
+        content: "";
+        height: 1px;
+        flex: 1;
+        background: var(--line);
+      }
+
+      h3 {
+        margin: 18px 0 6px;
+        color: var(--ink);
+        font-size: 1.08rem;
+        font-weight: 750;
+        line-height: 1.4;
+      }
+
+      p {
+        margin-bottom: 12px;
+        color: #4b5563;
+      }
+
+      address {
+        margin-top: 14px;
+        color: var(--muted);
+        font-style: normal;
+        line-height: 1.55;
+      }
+
+      time {
+        color: var(--accent);
+        font-size: 0.92rem;
+        font-weight: 700;
+      }
+
+      a {
+        color: var(--navy);
+        font-weight: 650;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--accent);
+      }
+
+      ul {
+        margin: 8px 0 18px;
+        padding: 0;
+        list-style: none;
+      }
+
+      li {
+        position: relative;
+        margin-bottom: 7px;
+        padding-left: 18px;
+        color: #4b5563;
+      }
+
+      li::before {
+        content: "";
+        position: absolute;
+        top: 0.72em;
+        left: 0;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--accent);
+        transform: translateY(-50%);
+      }
+
+      article p {
+        padding: 12px 16px;
+        border-left: 3px solid #fed7aa;
+        background: #fffaf5;
+      }
+
+      .job-title {
+        display: inline-block;
+        margin: 8px 0 2px;
+        color: var(--accent);
+        font-size: 1.05rem;
+        font-weight: 800;
+      }
+
+      .contact {
+        margin-top: 2px;
+      }
+
+      .links {
+        margin-top: 34px;
+        padding: 20px 24px;
+        border: 1px solid #fde0c3;
+        border-radius: 10px;
+        background: #fffaf5;
+      }
+
+      .links h2,
+      .links h3 {
+        margin-top: 0;
+        margin-bottom: 8px;
+        color: var(--navy);
+      }
+
+      .links h2::after,
+      .links h3::after {
+        display: none;
+      }
+
+      .links ul {
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 640px) {
+        html {
+          background: var(--surface);
+        }
+
+        body {
+          margin: 0;
+          padding: 28px 20px;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        h1 {
+          font-size: 2.25rem;
+        }
+
+        h2 {
+          margin-top: 26px;
+        }
+      }
+
+      @media print {
+        html,
+        body {
+          background: #ffffff;
+        }
+
+        body {
+          max-width: none;
+          margin: 0;
+          padding: 20px;
+          border: 0;
+          box-shadow: none;
+        }
+
+        a {
+          text-decoration: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <hr>
+      <h1>Muhammad Atif</h1>
+      <span class="job-title">Junior Frontend Developer</span>
+      <div class="contact">
+        <address>
+          Village Murdowal <br>
+          Shakargarh, Punjab, Pakistan <br>
+          <a href="tel:+923241239931">+92 324-1239931</a><br>
+          <a href="mailto:a.r029@icloud.com">a.r029@icloud.com</a>
+        </address>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Skills</h2>
+        <p>
+          HTML, CSS, JavaScript, Accessibility, Figma to Design, Responsive Web
+          Design, Technical Writing, Presentation
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <h3>University of Narowal - Bachelor of Computer Science</h3>
+        <p>
+         <time datetime="2021-11">November 2021</time>
+         - 
+         <time datetime="2025-08">August 2025</time>
+        </p>
+      
+        <article>
+          <p>
+            I don't remember anything interesting or exciting we did in University
+            other than just chilling with friends and wandering around and
+            laughing and teasing each other. </p>
+            <p>
+            There was one thing actually, only one, that really meant something to
+            me. But unfortunately I can't mention it here or anywhere else too. It's quite
+            personal you know.
+          </p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <h3>Salaar Technologies, Lahore - Junior Frontend Developer</h3>
+        <p>
+          <time datetime="2026-02">February 2026</time> -
+          <time datetime="2026-08">August 2026</time>
+        </p>
+        <ul>
+          <li>Learnt to design attractive websites and user interfaces in Figma</li>
+          <li>Learnt to create semantic HTML webpages</li>
+          <li>Learnt to style HTML pages with CSS</li>
+          <li>Learnt to make webpages responsive</li>
+          <li>Learnt the basics of JavaScript and how to make static webpages interactive</li>
+        </ul>
+
+        <h3>Al-Shifa Institute of Health Sciences, Narowal - Frontend Developer
+          and Project Management</h3>
+        <p><time datetime="2026-11">November 2026</time> - Ongoing</p>
+        <ul>
+          <li>Managed the ongoing projects of the Institute</li>
+          <li>Built and managed the official website of the Institute</li>
+        </ul>
+      </section>
+      <section class="links">
+        <h3>Across the Internet</h3>
+        <ul>
+          <li><a href="#">My Github Profile</a></li>
+          <li><a href="#">My LinkedIn Profile</a></li>
+          <li><a href="#">My Portfolio</a></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
