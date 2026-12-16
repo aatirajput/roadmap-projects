@@ -9,14 +9,6 @@
 //formatTemperature(value, unit) should return display text such as "77 F" or "20 C".
 
 // Sample checks:
-// const fahrenheit = celsiusToFahrenheit(25);
-// console.log(formatTemperature(fahrenheit, 'F'));
-// const celsius = fahrenheitToCelsius(68);
-// console.log(formatTemperature(celsius, 'C'));
-// const freezingFahrenheit = celsiusToFahrenheit(0);
-// console.log(formatTemperature(freezingFahrenheit, 'F'));
-// const freezingCelsius = fahrenheitToCelsius(32);
-// console.log(formatTemperature(freezingCelsius, 'C'));
 
 function celsiusToFahrenheit(celsius) {
   const inFahrenheit = celsius * 1.8 + 32;
@@ -46,9 +38,18 @@ function formatTemperature(value, unit) {
     return `Invalid Input`;
   }
 }
-console.log(celsiusToFahrenheit(10));
-console.log(fahrenheitToCelsius(50));
-console.log(formatTemperature(celsiusToFahrenheit(10), "f"));
-console.log(formatTemperature(50, "f"));
-console.log(formatTemperature(fahrenheitToCelsius(50), "C"));
-console.log(formatTemperature(10, "celsius"));
+// console.log(celsiusToFahrenheit(10));
+// console.log(fahrenheitToCelsius(50));
+// console.log(formatTemperature(celsiusToFahrenheit(10), "f"));
+// console.log(formatTemperature(50, "f"));
+// console.log(formatTemperature(fahrenheitToCelsius(50), "C"));
+// console.log(formatTemperature(10, "celsius"));
+
+const fahrenheit = celsiusToFahrenheit(25);
+console.log(formatTemperature(fahrenheit, "F"));
+const celsius = fahrenheitToCelsius(68);
+console.log(formatTemperature(celsius, "C"));
+const freezingFahrenheit = celsiusToFahrenheit(0);
+console.log(formatTemperature(freezingFahrenheit, "F"));
+const freezingCelsius = fahrenheitToCelsius(32);
+console.log(formatTemperature(freezingCelsius, "C"));
